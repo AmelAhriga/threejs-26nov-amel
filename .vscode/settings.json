@@ -1,0 +1,7 @@
+{
+  "github.copilot.chat.commitMessageGeneration.instructions": [
+    {
+      "text": "Write the commit message in Conventional Commits format: <type>: <short description>. Use one of these types: feat, fix, style, refactor, docs, chore. Write the description in English, in lowercase, in the imperative mood (e.g. 'add', not 'added'), without a period at the end, and keep it under 72 characters. Example: 'feat: add gui controls for the cube'."
+    }
+  ]
+}
